@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# venv
+.venv
+
+# Outputs
+artifacts/
+checkpoints/
+logs/
+*.bin
+*.pt
+*.safetensors
+
+# Data
+corpus/

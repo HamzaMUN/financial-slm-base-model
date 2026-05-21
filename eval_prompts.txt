@@ -1,0 +1,24 @@
+# Accounting domain prompts
+Explain the purpose of the statement of cash flows and list its three sections.
+What is the difference between accrual accounting and cash accounting? Give an example.
+Walk through the double-entry for recording depreciation using the straight-line method.
+Define assets, liabilities, and equity, and explain how they relate in the accounting equation.
+Explain the difference between IFRS and GAAP in one paragraph.
+Provide a concise explanation of revenue recognition under IFRS 15.
+What is a trial balance and why do accountants prepare it?
+Describe how to prepare a bank reconciliation with common adjustments.
+Explain the treatment of inventory under IAS 2, including cost formulas.
+Outline the steps to compute taxable profit from accounting profit (high level).
+Explain what a provision is under IAS 37 and give two examples.
+What is goodwill in a business combination and how is it tested for impairment?
+Describe the components of a cash flow forecast and why it matters.
+Explain the difference between capital expenditure and operating expenditure.
+Compute gross margin and net margin: Revenue 120,000; COGS 72,000; operating expenses 24,000; tax 6,000.
+Write a short audit-style response: identify 3 red flags in a company with rapidly rising revenue but flat cash flow.
+
+# General English sanity checks
+Write a clear, friendly email requesting a meeting next week.
+Summarize the plot of a fictional short story about a lost map and a reunion.
+Explain how a bicycle works in simple terms.
+Rewrite this sentence to be more professional: "hey i need this asap thanks".
+Give three pros and three cons of remote work.

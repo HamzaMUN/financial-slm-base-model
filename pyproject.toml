@@ -1,0 +1,19 @@
+[project]
+name = "yn-base-model"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.12.0",
+    "datasets>=4.4.2",
+    "sentencepiece>=0.2.1",
+    "tokenizers>=0.22.1",
+    "torch==2.5.1+cu121",
+    "torchvision==0.20.1+cu121",
+    "torchaudio==2.5.1+cu121",
+    "transformers>=4.57.3",
+]
+
+[[tool.uv.index]]
+url = "https://download.pytorch.org/whl/cu121"
