@@ -64,3 +64,4 @@ uv run python scripts/train_base.py --resume "checkpoints\\yn_base\\checkpoint-X
 
 - Training uses GPU if available (FP16); CPU otherwise.
 - Adjust `batch-size` and `grad-accum` to fit GPU memory.
+- Download the model weights from [here](https://drive.google.com/drive/folders/1LXFEzBsSEm4KBo-3dJ1m-oVr0d6wt-Ta?usp=drive_link).
